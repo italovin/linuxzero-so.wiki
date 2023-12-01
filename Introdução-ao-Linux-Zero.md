@@ -1,0 +1,1 @@
+A distribuição que pretendemos criar ao longo da disciplina de Sistemas Operacionais é chamada de Linux Zero, baseada na distro Ubuntu. O trabalho teve como alvo a criação  
