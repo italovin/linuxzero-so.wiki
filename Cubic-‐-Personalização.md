@@ -1,0 +1,1 @@
+O Cubic é um programa para distros Ubuntu para criar customizações dessa mesma distro. Utilizaremos uma ISO do site oficial do Ubuntu, mais especificamente a versão 22.04 LTS, isto é, a última versão de suporte de longo prazo. 
