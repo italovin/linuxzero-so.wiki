@@ -1,4 +1,4 @@
-<p align="justify">O Cubic (https://github.com/PJ-Singh-001/Cubic/wiki/Start-Page) é um programa para distros Ubuntu, podendo ser utilizado até mesmo no Linux Mint e Zorin OS, para criar customizações dessa mesma distro. Utilizaremos uma ISO do site oficial do Ubuntu, mais especificamente a versão 22.04 LTS, isto é, a última versão de suporte de longo prazo. </p>
+<p align="justify">O Cubic (https://github.com/PJ-Singh-001/Cubic) é um programa para distros Ubuntu, podendo ser utilizado até mesmo no Linux Mint e Zorin OS, para criar customizações dessa mesma distro. Utilizaremos uma ISO do site oficial do Ubuntu, mais especificamente a versão 22.04 LTS, isto é, a última versão de suporte de longo prazo. </p>
 
 ![Cubic](https://github.com/italovin/linuxzero-so/blob/main/images/cubic_512x512.png)
 
