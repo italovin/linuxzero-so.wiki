@@ -4,3 +4,4 @@
 
 ## Instalação via terminal
 
+Primeiramente
