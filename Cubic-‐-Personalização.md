@@ -13,3 +13,16 @@ sudo apt update
 sudo apt install --no-install-recommends cubic</code></pre>
 
 Após isso, o Cubic pode ser encontrado no menu de aplicativos do Gnome.
+
+## Páginas do Cubic
+
+Podemos configurar diversas opções no Cubic. A tela inicial é esta:<br>
+![Captura de tela de 2023-12-02 17-06-46](https://github.com/italovin/linuxzero-so/assets/141502370/f8a067fe-7621-47a4-bc07-7bb890c32fdc)
+
+Ao inserirmos um caminho onde colocaremos nosso projeto de ISO customizada, avançaremos para isto:<br>
+![Captura de tela de 2023-12-02 17-07-35](https://github.com/italovin/linuxzero-so/assets/141502370/ded7524a-c14a-47b8-9d2f-6e123ee9fb7b)
+
+Inserimos as informações de nome da distro, nome da ISO, versão e etc. para finalmente chegarmos numa das páginas principais, que é a Terminal Page:<br>
+![Captura de tela de 2023-12-02 17-07-49](https://github.com/italovin/linuxzero-so/assets/141502370/05a00847-2acd-4b90-a79c-a0d8de0f6ff7)
+
+Nessa página, que é um terminal virtual, realizaremos diversas configurações, adição de arquivos e parâmetros para a personalização da distro Zero.
