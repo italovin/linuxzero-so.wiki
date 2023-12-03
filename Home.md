@@ -6,6 +6,6 @@ Disciplina: SISTEMAS OPERACIONAIS<br>
 
 Curso: Ciência da Computação, IFMA - Imperatriz. 6° período<br>
 
-Professor Paulo Henrique Sousa Barbosa (https://github.com/agenteph)<br>
+Professor: [Paulo Henrique Sousa Barbosa](https://github.com/agenteph)<br>
 
 
