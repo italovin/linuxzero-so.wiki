@@ -1,2 +1,2 @@
 
-*[home]: https://github.com/italovin/linuxzero-so/wiki
+[Home](https://github.com/italovin/linuxzero-so/wiki)
