@@ -24,3 +24,8 @@ Depois disso, executamos <code>glib-compile-schemas /usr/share/glib-2.0/schemas<
 
 ## Tela de Inicialização
 
+Alteramos o tema Plymouth para um tema customizado (https://www.gnome-look.org/p/1805336). Baixamos e arrastamos os arquivos de linux-penguin.zip para a Terminal Page no caminho <code>/usr/share/plymouth/themes</code> e executamos <code>update-alternatives --set default.plymouth /usr/share/plymouth/themes/linux-penguin/linux-penguin.plymouth</code> e depois <code>update-initramfs -u</code>. Basta alterarmos também a logo de <code>/usr/share/plymouth/ubuntu-logo.png</code>, inserindo uma com o mesmo nome.
+
+![VirtualBox_UbuntuVM_04_12_2023_14_10_55](https://github.com/italovin/linuxzero-so/assets/141502370/148fd57c-1220-462a-bd35-788ee04f087f)
+
+![VirtualBox_UbuntuVM_04_12_2023_14_11_41](https://github.com/italovin/linuxzero-so/assets/141502370/5a5f93cb-bac8-4787-b8e8-8c530c85b472)
