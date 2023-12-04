@@ -19,4 +19,5 @@ No segmento org.gnome.desktop.interface:ubuntu alteramos gtk-theme, icon-theme e
 
 ![Captura de tela de 2023-12-04 13-54-11](https://github.com/italovin/linuxzero-so/assets/141502370/24e3d7a8-46ce-4be8-ae4b-4895bfd7ce3f)
 
+
 Depois disso, executamos <code>glib-compile-schemas /usr/share/glib-2.0/schemas</code> para recompilarmos os schemas padrão da distro da nossa distro Linux Zero.
