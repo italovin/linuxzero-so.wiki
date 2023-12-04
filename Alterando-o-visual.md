@@ -21,3 +21,6 @@ No segmento org.gnome.desktop.interface:ubuntu alteramos gtk-theme, icon-theme e
 
 
 Depois disso, executamos <code>glib-compile-schemas /usr/share/glib-2.0/schemas</code> para recompilarmos os schemas padrão da distro da nossa distro Linux Zero.
+
+## Tela de Inicialização
+
