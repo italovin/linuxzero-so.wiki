@@ -1,6 +1,6 @@
 IFMA - Instituo Federal do Maranhão<br>
 
-Alunos: [Italo Vinícius Macedo Silva](https://github.com/italovin), [Jidean Viana](https://github.com/JideanViana), [José Almir Gomes Dos Santos Junior](https://github.com/JRMadara), [Lucas Souza Rebouças](https://github.com/lucassreboucas), Priscila Oliveira, Toniel Lima<br>
+Alunos: [Italo Vinícius Macedo Silva](https://github.com/italovin), [Jidean da Silva Viana](https://github.com/JideanViana), [José Almir Gomes Dos Santos Junior](https://github.com/JRMadara), [Lucas Souza Rebouças](https://github.com/lucassreboucas), Priscila Oliveira, Toniel Lima<br>
 
 Disciplina: SISTEMAS OPERACIONAIS<br>
 
