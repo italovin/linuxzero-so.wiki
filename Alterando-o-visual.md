@@ -8,3 +8,5 @@ Na Terminal Page do Cubic, no diretório <code>/usr/share/backgrounds</code> arr
 
 Agora, em <code>/usr/share/gnome-background-properties</code> criamos um xml com <code>touch zero-wallpapers.xml</code> para configurarmos papéis de parede para aparecem no segmento de opções de escolha na janela de personalização do background. Digitamos o seguinte para acrescentarmos 4 backgrounds às opções:
 ![Captura de tela de 2023-12-03 11-04-38](https://github.com/italovin/linuxzero-so/assets/141502370/e6f2c78c-f463-46ff-9260-2a6b8e1cb2a2)
+
+## 
