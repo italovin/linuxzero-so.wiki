@@ -10,3 +10,5 @@
 - [Guias](https://github.com/italovin/linuxzero-so/wiki/Guias)
 
 - [Alterando o visual](https://github.com/italovin/linuxzero-so/wiki/Alterando-o-visual)
+
+- [Live ISO](https://github.com/italovin/linuxzero-so/wiki/Live-ISO)
